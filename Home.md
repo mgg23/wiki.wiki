@@ -15,3 +15,17 @@ em branco
 ## Listas
 
 ### Listas não ordenadas
+
+Podem ser criadas utilizando *,+,-
+
+* item 1
+* item 2
+
+Pode-se misturar simbolos diferentes na mesma lista,mas o mias "comum" é usar simbolos diferentes para niveis diferentes
+
+* item 1 
+  + subitem 1.1
+* item 2
+  + subitem  2.1
+  + subitem 2.2
+     - subsitem 2.2.1
