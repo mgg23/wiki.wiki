@@ -29,3 +29,11 @@ Pode-se misturar simbolos diferentes na mesma lista,mas o mias "comum" é usar s
   + subitem  2.1
   + subitem 2.2
      - subsitem 2.2.1
+
+### Listas ordenadas 
+
+1. Cebola
+2. Batatas
+3. Ovos
+   1. cozidos
+   2. crus
