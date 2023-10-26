@@ -72,6 +72,30 @@ if_name_ == '_main_':
 
 ## Links
 
-* [Ualg](https://ualg.pt)
+* [Ualg](https://www.ualg.pt)
 * Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositorio
-## Imagem 
+* Link para outra página do mesmo wiki : **TODO**
+
+#### Links de referencia
+
+O link para a [ Universisade do Algarve][ualg], ou para o [Githib][1],
+ou para [google].
+
+
+[ualg]: https://www.ualg.pt
+[google]: https://google.com
+[1]: https:github.com
+
+[Voltar ao inicio] (#A-sintaxe-básica-do-Markdown)
+
+
+
+## Imagens
+
+Imagens é como se fossem links, para com um ! no inicio
+
+![Estudar onde é bom viver](https://www.ualg.pt/sites/default/files/inline-images/estudar_3.png)
+
+![imortal]![EdMF7REXsAEEHa4](https://github.com/mgg23/wiki/assets/149081700/62c12110-48ad-4128-972c-b92a3eb8b263)
+
+
